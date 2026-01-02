@@ -18,6 +18,7 @@ export default function RootLayout() {
         {/* <Stack.Screen name="(tabs)" options={{ headerShown: false }} /> */}
         <Stack.Screen name="index" options={{ presentation: 'modal', title: 'Home', headerShown: false}} />
         <Stack.Screen name="contact" options={{ presentation: 'modal', title: 'Contact us' }} />
+        <Stack.Screen name= "+not-found" />
         
       </Stack>
       <StatusBar style="auto" />
